@@ -1,4 +1,4 @@
 ## Hi there, Jhun here 👋
-> **create > consume**
+> **i create something**
 
 
